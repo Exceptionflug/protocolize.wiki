@@ -1,6 +1,5 @@
-# Getting started
 In this page you will learn how you can start using Protocolize in your projects.
-## Build Tools
+# Build Tools
 At first you need to add the repository to your pom file (or your gradle build configuration).
 ```xml
 <repository>
@@ -37,5 +36,5 @@ To get all available modules, you have to add all the following dependencies:
 ```
 You can see the latest version on the [README.md](https://github.com/Exceptionflug/protocolize/blob/master/README.md) page.
 
-## plugin.yml
+# plugin.yml
 You have to add `protocolize-plugin` to the `depends` array in your plugin description file.

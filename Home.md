@@ -4,7 +4,7 @@ Everything shown here is valid for Protocolize Regular & Protocolize Pro.
 
 ## Table of contents
 
-1. Getting started
+1. [Getting started](https://github.com/Exceptionflug/protocolize/wiki/Getting-started)
 2. Packet listening
 3. Sending packets
 4. Inventories

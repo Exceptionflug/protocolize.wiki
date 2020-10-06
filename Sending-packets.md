@@ -9,3 +9,6 @@ Sending a packet to a server (for example a `HeldItemChange` packet):
 ```java
 server.unsafe().sendPacket(new HeldItemChange(slot));
 ```
+
+### Sendable packets
+You can send all packets that are extending `net.md_5.bungee.protocol.DefinedPacket`. This means you can send all packets implemented by BungeeCord and Protocolize.

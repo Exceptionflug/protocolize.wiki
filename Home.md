@@ -8,4 +8,4 @@ Everything shown here is valid for Protocolize Regular & Protocolize Pro.
 2. [Packet listening](https://github.com/Exceptionflug/protocolize/wiki/Packet-listening)
 3. [Sending packets](https://github.com/Exceptionflug/protocolize/wiki/Sending-packets)
 4. [Inventories](https://github.com/Exceptionflug/protocolize/wiki/Inventories)
-5. Sounds
+5. [Sounds](https://github.com/Exceptionflug/protocolize/wiki/Sounds)

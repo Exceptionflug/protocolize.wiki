@@ -67,4 +67,5 @@ Now you can set custom items using the `setItem` method.
 inventory.setItem(40, new ItemStack(ItemType.BLAZE_ROD));
 ```
 Please note that you will have to use the minecraft slot index numbers. **Not the bukkit converted ones**. Click [here](https://wiki.vg/File:Inventory-slots.png) for the minecraft slot index numbers.
+
 After changing the contents of the player inventory, it is neccessary to call `inventory.update();`.

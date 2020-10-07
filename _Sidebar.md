@@ -1,4 +1,4 @@
-- [Getting started](https://github.com/Exceptionflug/protocolize/wiki)
+- [Home](https://github.com/Exceptionflug/protocolize/wiki)
 - [Getting started](https://github.com/Exceptionflug/protocolize/wiki/Getting-started)
 - [Sending packets](https://github.com/Exceptionflug/protocolize/wiki/Sending-packets)
 - [Inventories](https://github.com/Exceptionflug/protocolize/wiki/Inventories)

@@ -100,7 +100,7 @@ Inventory inventory = event.player().registeredInventories().get(event.packet().
 
 ## PlayerInteractEvent
 
-You can register a `Consumer<PlayerInteract>` using `ProtocolizePlayer#onInteract`. This will register the interact consumer **only** for that specific player. If you wish to register interact consumers for all player, consider using something like this during enable:
+You can register a `Consumer<PlayerInteract>` using `ProtocolizePlayer#onInteract`. This will register the interact consumer **only** for that specific player. If you wish to register interact consumers for all players, consider using something like this during enable:
 ```java
 Protocolize.playerProvider().onConstruct(player -> {
     player.onInteract(interact -> {
@@ -109,3 +109,41 @@ Protocolize.playerProvider().onConstruct(player -> {
 });
 ```
 This will automatically execute your interact consumer registration when a ProtocolizePlayer has been constructed.
+
+# Implement custom packets
+
+Protocolize v2 packets are beeing implemented **platform independent**. This means that one packet implementation is used on BungeeCord and Velocity. You can [take a look at some Protocolize predefined packets](https://github.com/Exceptionflug/protocolize-data/blob/master/protocolize-data-bundle/src/main/java/dev/simplix/protocolize/data/packets).
+
+## AbstractPacket
+
+In Protocolize v1, you could also directly extend BungeeCord's `DefinedPacket` class but in Protocolize v2, the `AbstractPacket` class is now mandatory to use for custom implemented packets. You can only register packets using the `ProtocolRegistrationProvider` that are extending `AbstractPacket`.
+
+## Mappings
+
+Protocolize v2 adapts the already existing Protocolize v1 item protocol mapping system for every protocol aspect. Packet mappings are now used to be a `List<ProtocolIdMapping>` and are ranged. Here is an example on how to create such a list for your custom implemented packet:
+```java
+public final static List<ProtocolIdMapping> MAPPINGS = Arrays.asList(  
+    AbstractProtocolMapping.rangedIdMapping(MINECRAFT_1_8, MINECRAFT_1_8, 0x08),  
+    AbstractProtocolMapping.rangedIdMapping(MINECRAFT_1_9, MINECRAFT_1_11_2, 0x1C),  
+    AbstractProtocolMapping.rangedIdMapping(MINECRAFT_1_12, MINECRAFT_1_12_2, 0x1F),  
+    AbstractProtocolMapping.rangedIdMapping(MINECRAFT_1_13, MINECRAFT_1_13_2, 0x29),  
+    AbstractProtocolMapping.rangedIdMapping(MINECRAFT_1_14, MINECRAFT_1_15_2, 0x2C),  
+    AbstractProtocolMapping.rangedIdMapping(MINECRAFT_1_16, MINECRAFT_1_16_1, 0x2D),  
+    AbstractProtocolMapping.rangedIdMapping(MINECRAFT_1_16_2, MINECRAFT_1_17_1, 0x2E)  
+);
+```
+Just static import `dev.simplix.protocolize.api.util.ProtocolVersions.*` so that you can directly use the protocol version constants.
+
+Ranged mappings work in the way that they are valid for all protocol versions between the start version and the end version:
+```java
+// id 0x1C for 1.9, 1.9.1, 1.9.2, 1.9.3, 1.9.4, 1.10.x, 1.11, 1.11.1, 1.11.2
+AbstractProtocolMapping.rangedIdMapping(MINECRAFT_1_9, MINECRAFT_1_11_2, 0x1C)
+```
+
+## Registration
+
+Custom packets are now beeing registered by the `ProtocolRegistrationProvider`:
+
+```java
+Protocolize.protocolRegistration().registerPacket(WindowItems.MAPPINGS, Protocol.PLAY, PacketDirection.CLIENTBOUND, WindowItems.class);
+```

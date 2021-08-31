@@ -22,5 +22,5 @@ At first you need to add the repository and dependency to your pom file (or your
 ```
 You can see the latest version on the [README.md](https://github.com/Exceptionflug/protocolize/blob/master/README.md) page.
 
-## plugin.yml
-You have to add `Protocolize` to the `depends` array in your plugin description file.
+## Plugin dependency
+On BungeeCord, you have to add `Protocolize` to the `depends` array in your plugin description file. If you are using Velocity, be sure to add `protocolize` as dependency property to the `@Plugin` annotation.

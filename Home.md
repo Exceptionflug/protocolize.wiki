@@ -1,6 +1,6 @@
 # Welcome to the Protocolize wiki!
 
-Everything shown here is valid for Protocolize Regular & Protocolize Pro.
+Everything shown here is valid for Protocolize 2.x
 
 ## Table of contents
 

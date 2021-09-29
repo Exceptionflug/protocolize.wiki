@@ -1,3 +1,4 @@
+
 ![banner](https://i.imgur.com/ZQuEZex.png)
 # Welcome to the Protocolize wiki!
 
@@ -11,3 +12,7 @@ Everything shown here is valid for Protocolize v2. If you finding yourself migra
 4. [Register packets](https://github.com/Exceptionflug/protocolize/wiki/Migrating-from-Protocolize-v1#implement-custom-packets)
 5. [Inventories](https://github.com/Exceptionflug/protocolize/wiki/Inventories)
 6. [Sounds](https://github.com/Exceptionflug/protocolize/wiki/Sounds)
+
+## Further help required?
+
+Feel free to join our [support discord server](https://discord.simplixsoft.com/) to ask for help.

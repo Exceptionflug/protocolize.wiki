@@ -79,6 +79,10 @@ There are no static module classes anymore. Their functionality has been moved i
 ProtocolizePlayer player = Protocolize.playerProvider().player(uniqueId);
 ```
 
+## ItemType
+The `ItemType` enum constants have been renamed and will be named after the official latest minecraft item names.
+The constant `NO_DATA` has been removed. To achieve the same result, set the item type of the `ItemStack` to `null`.
+
 # Events
 
 Due to the lack of an platform independent event api, there are no events anymore.

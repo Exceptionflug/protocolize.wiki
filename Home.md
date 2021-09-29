@@ -1,6 +1,7 @@
+![banner](https://i.imgur.com/ZQuEZex.png)
 # Welcome to the Protocolize wiki!
 
-Everything shown here is valid for Protocolize 2.x
+Everything shown here is valid for Protocolize v2. If you finding yourself migrating from Protocolize v1, you should check out [this article about migration](https://github.com/Exceptionflug/protocolize/wiki/Migrating-from-Protocolize-v1).
 
 ## Table of contents
 

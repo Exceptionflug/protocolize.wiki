@@ -4,7 +4,7 @@ Protocolize supports the usage of inventories. With protocolize, you can create 
 Creating a custom inventory is pretty straight forward. Just construct a new instance of `dev.simplix.protocolize.api.inventory.Inventory` and you are good to go.
 ```java
 Inventory inventory = new Inventory(InventoryType.GENERIC_9X4);
-inventory.title("§9Inventory");
+inventory.title(ChatElement.ofLegacyText("§9Inventory"));
 ```
 This will create a chest inventory with 4 rows. Feel free to check out other `InventoryType`s as well!
 
@@ -28,7 +28,7 @@ The `Inventory` class allows to register a `Consumer<InventoryClick>` using the 
 
 ```java
 Inventory inventory = new Inventory(InventoryType.GENERIC_9X4);
-inventory.title("§9Inventory");
+inventory.title(ChatElement.ofLegacyText("§9Inventory"));
 inventory.onClick(click -> {
     player.sendMessage("Clicked on slot " + click.slot());
 });

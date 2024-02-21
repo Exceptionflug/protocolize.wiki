@@ -15,4 +15,4 @@ Everything shown here is valid for Protocolize v2. If you finding yourself migra
 
 ## Further help required?
 
-Feel free to join our [support discord server](https://discord.simplixsoft.com/) to ask for help.
+Feel free to join our [support discord server](https://discord.com/invite/ZsYjwcNRbV) to ask for help.

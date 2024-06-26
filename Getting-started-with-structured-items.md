@@ -18,7 +18,7 @@ Protocolize only supports a few of all available structured components. Here is 
 Everything not listed here is **not** supported by default (e.g. enchantments, banners). As always you can implement missing StructuredComponents yourself using the Protocolize API.
 
 # Using structured components
-### Display name and lore
+## Display name and lore
 The `ItemStack` class still contains the attributes for the display name of the item and it's lore. When they are not null, then Protocolize will use the values from the ItemStack class and will write components based on them during serialization. Your own applied `LoreComponent` and/or `CustomNameComponent` will get overridden!
 
 ## Get an existing structured component
